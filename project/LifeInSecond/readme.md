@@ -18,12 +18,3 @@
 3. Quy toàn bộ khoảng đó ra **giây**.
 4. Từ số giây, tính các chỉ số bằng các hằng số ước lượng.
 
-**Hằng số gợi ý (ước lượng vui, các bạn có thể đổi):**
-
-| Hằng số | Giá trị |
-|---|---|
-| Chớp mắt | 15 lần/phút (chỉ tính lúc thức) |
-| Thời gian thức | 16 giờ/ngày |
-| Thời gian ngủ | 8 giờ/ngày |
-| Bữa cơm | 3 bữa/ngày |
-| Nhịp tim | 70 lần/phút |

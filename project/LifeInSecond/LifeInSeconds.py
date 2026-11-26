@@ -15,41 +15,41 @@ def calculate_life_stats(birth_date: date) -> Dict[str, Any]:
     if total_seconds < 0:
         raise ValueError("Ngày sinh không thể nằm ở tương lai!")
 
-    # Các hằng số quy đổi cơ bản
+    # TODO 1: Thay các none bằng các phép tính toán.
     total_minutes = total_seconds / 60
-    total_hours = None
-    total_days = None
-    total_years = None
+    total_hours = total_minutes / 60
+    total_days = total_hours / 24
+    total_years = total_days // 365
     # 1. Nhịp tim: trung bình ~72 - 80 nhịp/phút (~1.25 nhịp/giây)
     heartbeats = int(total_seconds * 1.25)
     
     # 2. Chớp mắt: trung bình ~17 lần/phút (~0.283 lần/giây, không tính lúc ngủ)
     # Giả định ngủ 8 tiếng (chớp mắt trong 16 tiếng thức mỗi ngày = 2/3 thời gian)
-    waking_seconds = None
-    blinks = None
+    waking_seconds = total_hours*2/3 *3600
+    blinks = float(waking_seconds*0.283) #biến phụ thuộc - biến độc lập -> AI, xác suất thông kê,...
     
     # 3. Hít thở: trung bình ~14 lần/phút
-    breaths = None
+    breaths = total_minutes*14
     
     # 4. Thời gian ngủ: trung bình 1/3 cuộc đời (~8 tiếng/ngày)
-    sleep_days = None
+    sleep_days = total_hours/(3*24) #(total_days - waking_seconds) * 3600 / 24. total_days/3
     
     # 5. Số bữa cơm: trung bình 3 bữa/ngày
-    meals = None
+    meals = total_days * 3
     
     # 6. Lượng nước uống: trung bình ~2 lít/ngày
-    water_liters = None
+    water_liters = total_days * 2
     
     # 7. Số bước chân: trung bình ~5,000 bước/ngày
-    steps = None
+    steps = total_days*5000
     
     # 8. Số giấc mơ: trung bình 4 giấc mơ mỗi đêm
-    dreams = None
+    dreams = total_days*4
 
     return {
         "birth_date": birth_date.strftime("%Y-%m-%d"),
         "total_seconds": total_seconds,
-        "total_days": None #Sửa ở đây nữa nè
+        "total_days": total_days,
         "total_years": round(total_years, 2),
         "stats": [
             {

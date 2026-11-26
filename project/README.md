@@ -28,3 +28,7 @@
 - Học về:
     - phép chia
     - số float...
+
+# Ball fight
+- Khởi tạo cơ sở dữ liệu cho các loại ball
+- 

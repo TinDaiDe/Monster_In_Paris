@@ -52,7 +52,7 @@ JavaScript **không gọi trực tiếp** được hàm Python. Nó phải gửi
 - Các thẻ trong `<body>` là **HTML** (tiêu đề, ô nhập, nút, đoạn chữ).
 - Phần trong `<script>` là **JavaScript**: khi bấm nút, gửi request bằng `fetch`, nhận JSON, rồi ghi kết quả lên trang.
 
-Bạn **không cần tự viết** những thứ này (có thể nhờ AI), nhưng nên đọc hiểu được nó đang làm gì.
+Bạn **không cần tự viết** những thứ này (Thường anh sẽ viết sẵn hoặc dùng công nghệ hắc ám), nhưng nên đọc hiểu được nó đang làm gì.
 
 ## Tự kiểm tra
 
